@@ -1,0 +1,166 @@
+.footer {
+    background-color: #050505;
+    color: #888;
+    padding: 80px 20px 40px;
+    border-top: 1px solid #111;
+    font-family: inherit;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.topSection {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 60px;
+    margin-bottom: 80px;
+}
+
+.brandColumn {
+    flex: 1;
+    min-width: 300px;
+}
+
+.logo {
+    color: #fff;
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    max-width: 320px;
+}
+
+.trustBadges {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    background: #0a0a0a;
+    border: 1px solid #222;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #666;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.badge:hover {
+    border-color: #444;
+    color: #999;
+}
+
+.badgeIcon {
+    filter: grayscale(1) brightness(0.8);
+    opacity: 0.5;
+}
+
+.linksGrid {
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.column {
+    min-width: 200px;
+}
+
+.columnTitle {
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 25px;
+}
+
+.list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.list li {
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+}
+
+.list a {
+    color: #888;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.list a:hover {
+    color: #fff;
+}
+
+.investorBtn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #111;
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border: 1px solid #333;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.investorBtn:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+.bottomSection {
+    border-top: 1px solid #111;
+    padding-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.copyright {
+    font-size: 0.8rem;
+}
+
+.complianceNote {
+    font-size: 0.75rem;
+    color: #444;
+    font-style: italic;
+}
+
+@media (max-width: 768px) {
+    .topSection {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .linksGrid {
+        gap: 40px;
+    }
+
+    .bottomSection {
+        flex-direction: column;
+        text-align: center;
+    }
+}
